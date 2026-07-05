@@ -1,0 +1,6 @@
+# Auto-generated data file
+students.json
+
+# Python cache
+__pycache__/
+*.pyc
